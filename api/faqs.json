@@ -1,0 +1,19 @@
+{
+    "faqs": [
+        {
+            "id": "f_68a80c3710b122.27122973",
+            "q": "hello",
+            "a": "Hello , How Can I Help You :)"
+        },
+        {
+            "id": "f_68a80d85634bb8.50575378",
+            "q": "make payment",
+            "a": "Transaction>payment"
+        },
+        {
+            "id": "f_68a82a82d2b337.72682766",
+            "q": "hi",
+            "a": "Hi , How Can I Help You :)"
+        }
+    ]
+}

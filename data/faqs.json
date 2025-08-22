@@ -1,0 +1,7 @@
+{
+  "faqs": [
+    { "id": "f_1", "q": "shipping", "a": "Shipping usually takes 3-7 business days." },
+    { "id": "f_2", "q": "return", "a": "To return an item, go to Orders → Request return." },
+    { "id": "f_3", "q": "hello", "a": "Hello — how can I help you?" }
+  ]
+}
